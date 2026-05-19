@@ -124,7 +124,6 @@ function CounterStat({
     const numVal = parseInt(numericMatch[0], 10)
     const prefix = target.slice(0, numericMatch.index)
     const suffix = target.slice((numericMatch.index || 0) + numericMatch[0].length)
-    let frame = 0
     const duration = 1500
     const startTime = performance.now()
 
