@@ -1,0 +1,66 @@
+import { useRef } from 'react'
+import HexStatCard from './HexStatCard'
+
+const stats = [
+  { value: '18', label: 'LEVEL' },
+  { value: 'S', label: 'INTELLIGENCE' },
+  { value: 'A+', label: 'TECHNICAL' },
+  { value: 'A', label: 'LLM MASTERY' },
+  { value: 'B+', label: 'DEEP LEARNING' },
+  { value: 'A', label: 'SYSTEM DESIGN' },
+]
+
+export default function CharacterStats() {
+  const sectionRef = useRef<HTMLDivElement>(null)
+
+  return (
+    <section
+      ref={sectionRef}
+      className="relative w-full"
+      style={{
+        padding: '6rem 1.5rem',
+      }}
+    >
+      <div className="max-w-[1000px] mx-auto">
+        {/* Section Header */}
+        <div className="text-center mb-16">
+          <span
+            className="font-mono uppercase gradient-text"
+            style={{
+              fontSize: '0.75rem',
+              letterSpacing: '0.08em',
+              lineHeight: 1.5,
+            }}
+          >
+            // 01
+          </span>
+          <h2
+            className="font-display uppercase mt-3 mb-4"
+            style={{
+              fontSize: 'clamp(1.5rem, 3vw, 2.25rem)',
+              fontWeight: 400,
+              letterSpacing: '0.04em',
+              lineHeight: 1.2,
+              color: '#E8ECF1',
+            }}
+          >
+            CHARACTER STATS
+          </h2>
+          <div className="gradient-rainbow mx-auto" style={{ width: '80px', height: '1px' }} />
+        </div>
+
+        {/* Hex Stat Grid */}
+        <div className="flex flex-wrap justify-center gap-8 md:gap-12">
+          {stats.map((stat, i) => (
+            <HexStatCard
+              key={stat.label}
+              value={stat.value}
+              label={stat.label}
+              delay={i * 0.1}
+            />
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
