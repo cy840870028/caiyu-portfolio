@@ -18,7 +18,7 @@ interface Project {
 
 const projects: Project[] = [
   {
-    code: 'MISSION-01',
+    code: '任务-01 MISSION-01',
     title: '二次元IP设定一致性审核与问答系统',
     brief: '面向小说、游戏、动漫IP内容团队的剧情一致性审核系统，基于LangGraph + RAG构建',
     status: 'COMPLETED',
@@ -33,7 +33,7 @@ const projects: Project[] = [
     ],
   },
   {
-    code: 'MISSION-02',
+    code: '任务-02 MISSION-02',
     title: 'B站VTuber实时互动与控场Agent',
     brief: 'VTuber直播间弹幕互动、点歌队列、OBS控场和高风险发言拦截Agent',
     status: 'COMPLETED',
@@ -48,7 +48,7 @@ const projects: Project[] = [
     ],
   },
   {
-    code: 'MISSION-03',
+    code: '任务-03 MISSION-03',
     title: '电商商品智能分类上架系统',
     brief: '基于ResNet18的45类商品图像分类系统，端到端推理延迟<1秒',
     status: 'COMPLETED',
@@ -58,7 +58,7 @@ const projects: Project[] = [
     engineering: 'FastAPI高并发异步服务，RGBA预处理，端到端推理<1s',
     frontend: '拖拽上传、AI置信度展示、表单自动填充',
     objective: '为电商平台提供自动化商品图像分类和上架信息填充服务，大幅降低人工分类成本。',
-    architecture: ['PyTorch', 'ResNet18', 'FastAPI', 'Image Classification'],
+    architecture: ['PyTorch', 'ResNet18', 'FastAPI', '图像分类 Image Classification'],
     results: [
       '45类商品识别准确率85%+',
       '端到端推理延迟<1秒',
@@ -155,7 +155,7 @@ function ProjectCard({
                 textDecoration: 'none',
               }}
             >
-              View Details &rarr;
+              查看详情 View Details &rarr;
             </span>
           </div>
         </div>
@@ -181,7 +181,7 @@ function ProjectCard({
                   </p>
                 </div>
 
-                {/* Model Layer / Engineering / Frontend for project 3 */}
+                {/* Model Layer / 工程 Engineering / Frontend for project 3 */}
                 {project.modelLayer && (
                   <div className="mb-4">
                     <span className="font-mono text-xs tracking-[0.08em] text-[#00D4FF] uppercase">
@@ -195,7 +195,7 @@ function ProjectCard({
                 {project.engineering && (
                   <div className="mb-4">
                     <span className="font-mono text-xs tracking-[0.08em] text-[#00D4FF] uppercase">
-                      Engineering
+                      工程 Engineering
                     </span>
                     <p className="font-body text-sm text-[#8B95A5] leading-relaxed mt-2">
                       {project.engineering}
@@ -250,7 +250,7 @@ function ProjectCard({
                   </ul>
                 </div>
 
-                {/* Close button */}
+                {/* 收起 Close button */}
                 <button
                   onClick={(e) => {
                     e.stopPropagation()
@@ -258,7 +258,7 @@ function ProjectCard({
                   }}
                   className="mt-4 font-mono text-xs tracking-[0.08em] text-[#4A5568] hover:text-[#00D4FF] transition-colors duration-200"
                 >
-                  Close &times;
+                  收起 Close &times;
                 </button>
               </div>
             </motion.div>
@@ -322,7 +322,7 @@ export default function Projects() {
               lineHeight: 1.15,
             }}
           >
-            MISSION ARCHIVE
+            项目档案 MISSION ARCHIVE
           </h2>
           <div className="w-20 h-[1px] gradient-rainbow mb-10" />
         </div>

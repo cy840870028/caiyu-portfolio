@@ -3,10 +3,10 @@ import { Link, useLocation } from 'react-router-dom'
 import { Menu, X } from 'lucide-react'
 
 const navLinks = [
-  { label: 'Profile', href: '/#profile', section: 'profile' },
-  { label: 'Skills', href: '/#skills', section: 'skills' },
-  { label: 'Projects', href: '/#projects', section: 'projects' },
-  { label: 'Contact', href: '/#contact', section: 'contact' },
+  { label: '档案 Profile', href: '/#profile', section: 'profile' },
+  { label: '技能 Skills', href: '/#skills', section: 'skills' },
+  { label: '项目 Projects', href: '/#projects', section: 'projects' },
+  { label: '联系 Contact', href: '/#contact', section: 'contact' },
 ]
 
 export default function Navbar() {
@@ -110,7 +110,7 @@ export default function Navbar() {
           <button
             className="absolute top-5 right-6 text-[#00D4FF]"
             onClick={() => setMobileOpen(false)}
-            aria-label="Close menu"
+            aria-label="收起 Close menu"
           >
             <X size={28} />
           </button>

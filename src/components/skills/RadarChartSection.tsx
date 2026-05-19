@@ -13,10 +13,10 @@ import {
 gsap.registerPlugin(ScrollTrigger)
 
 const data = [
-  { subject: 'Engineering', value: 85, fullMark: 100 },
-  { subject: 'LLM Apps', value: 92, fullMark: 100 },
-  { subject: 'Knowledge Systems', value: 82, fullMark: 100 },
-  { subject: 'Deep Learning', value: 80, fullMark: 100 },
+  { subject: '工程 Engineering', value: 85, fullMark: 100 },
+  { subject: 'LLM应用 LLM Apps', value: 92, fullMark: 100 },
+  { subject: '知识系统 Knowledge Systems', value: 82, fullMark: 100 },
+  { subject: '深度学习 Deep Learning', value: 80, fullMark: 100 },
   { subject: 'System Design', value: 88, fullMark: 100 },
   { subject: 'Research', value: 75, fullMark: 100 },
 ]
@@ -87,7 +87,7 @@ export default function RadarChartSection() {
               color: '#E8ECF1',
             }}
           >
-            PROFICIENCY RADAR
+            熟练度雷达 PROFICIENCY RADAR
           </h2>
           <div className="gradient-rainbow mx-auto" style={{ width: '60px', height: '1px' }} />
         </div>

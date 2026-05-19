@@ -241,7 +241,7 @@ export default function DirectChannel() {
                 className="font-display text-2xl md:text-3xl uppercase tracking-[0.04em] mb-2"
                 style={{ color: '#E8ECF1', lineHeight: 1.2 }}
               >
-                DIRECT CHANNELS
+                直接频道 DIRECT CHANNELS
               </motion.h2>
               <motion.p
                 initial={{ opacity: 0 }}

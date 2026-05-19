@@ -8,7 +8,7 @@ interface Toast {
 }
 
 const COMMANDS: Record<string, string> = {
-  help: 'Available commands: help, email, phone, github, clear, exit',
+  help: '可用命令: help, email, phone, github, clear, exit',
   email: 'Email: 840870028@qq.com',
   phone: 'Phone: 15821415582',
   github: 'GitHub: github.com',
@@ -83,7 +83,7 @@ export default function FloatingCommandBar({ onClear }: FloatingCommandBarProps)
           setTimeout(() => navigate('/'), 500)
           break
         default:
-          showToast(`Unknown command: "${cmd}". Type 'help' for available commands.`, 'error')
+          showToast(`未知命令 Unknown command: "${cmd}". Type 'help' for available commands.`, 'error')
       }
 
       setInput('')
@@ -130,7 +130,7 @@ export default function FloatingCommandBar({ onClear }: FloatingCommandBarProps)
             onChange={(e) => setInput(e.target.value)}
             onFocus={() => setFocused(true)}
             onBlur={() => setFocused(false)}
-            placeholder="Type a command..."
+            placeholder="输入命令 Type a command..."
             className="font-mono text-sm bg-transparent border-none outline-none"
             style={{
               color: '#E8ECF1',

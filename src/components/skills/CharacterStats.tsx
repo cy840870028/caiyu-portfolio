@@ -2,12 +2,12 @@ import { useRef } from 'react'
 import HexStatCard from './HexStatCard'
 
 const stats = [
-  { value: '18', label: 'LEVEL' },
-  { value: 'S', label: 'INTELLIGENCE' },
-  { value: 'A+', label: 'TECHNICAL' },
-  { value: 'A', label: 'LLM MASTERY' },
-  { value: 'B+', label: 'DEEP LEARNING' },
-  { value: 'A', label: 'SYSTEM DESIGN' },
+  { value: '18', label: '等级 LEVEL' },
+  { value: 'S', label: '智力 INTELLIGENCE' },
+  { value: 'A+', label: '技术 TECHNICAL' },
+  { value: 'A', label: 'LLM掌握 LLM MASTERY' },
+  { value: 'B+', label: '深度学习 DEEP LEARNING' },
+  { value: 'A', label: '系统设计 SYSTEM DESIGN' },
 ]
 
 export default function CharacterStats() {
@@ -44,7 +44,7 @@ export default function CharacterStats() {
               color: '#E8ECF1',
             }}
           >
-            CHARACTER STATS
+            角色属性 CHARACTER STATS
           </h2>
           <div className="gradient-rainbow mx-auto" style={{ width: '80px', height: '1px' }} />
         </div>

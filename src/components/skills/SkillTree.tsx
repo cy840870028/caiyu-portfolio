@@ -10,59 +10,59 @@ const branches: {
   skills: SkillItem[]
 }[] = [
   {
-    title: 'ENGINEERING CORE',
+    title: '工程核心 ENGINEERING',
     level: 'LV.5/5',
     accentColor: '#00D4FF',
     icon: Code2,
     skills: [
-      { name: 'Python', description: 'Advanced. Primary language for all development.', level: 80, levelBar: '████░ 80%' },
-      { name: 'FastAPI', description: 'Expert. High-performance async API framework.', level: 95, levelBar: '█████ 95%' },
-      { name: 'RESTful API', description: 'Expert. API design, documentation, versioning.', level: 90, levelBar: '█████ 90%' },
-      { name: 'Git', description: 'Advanced. Branching strategies, CI/CD workflows.', level: 85, levelBar: '████░ 85%' },
-      { name: 'Docker', description: 'Advanced. Containerization, multi-stage builds.', level: 80, levelBar: '████░ 80%' },
-      { name: 'pytest', description: 'Advanced. Test-driven development, fixtures.', level: 82, levelBar: '████░ 82%' },
+      { name: 'Python', description: '高级. 所有开发的主要语言。Advanced.', level: 80, levelBar: '████░ 80%' },
+      { name: 'FastAPI', description: '专家. 高性能异步API框架。Expert.', level: 95, levelBar: '█████ 95%' },
+      { name: 'RESTful API', description: '专家. API设计、文档、版本控制。Expert.', level: 90, levelBar: '█████ 90%' },
+      { name: 'Git', description: '高级. 分支策略、CI/CD工作流。Advanced.', level: 85, levelBar: '████░ 85%' },
+      { name: 'Docker', description: '高级. 容器化、多阶段构建。Advanced.', level: 80, levelBar: '████░ 80%' },
+      { name: 'pytest', description: '高级. 测试驱动开发。Advanced.', level: 82, levelBar: '████░ 82%' },
     ],
   },
   {
-    title: 'LLM APPLICATION',
+    title: 'LLM 应用',
     level: 'LV.5/5',
     accentColor: '#7B61FF',
     icon: Brain,
     skills: [
-      { name: 'LangChain', description: 'Expert. Chain composition, tool integration, memory.', level: 92, levelBar: '█████ 92%' },
-      { name: 'LangGraph', description: 'Advanced. State machines, conditional routing.', level: 90, levelBar: '█████ 90%' },
-      { name: 'LlamaIndex', description: 'Advanced. Indexing strategies, query engines.', level: 85, levelBar: '████░ 85%' },
-      { name: 'RAG', description: 'Expert. Retrieval-Augmented Generation pipelines.', level: 93, levelBar: '█████ 93%' },
-      { name: 'GraphRAG', description: 'Advanced. Graph-based RAG for complex queries.', level: 80, levelBar: '████░ 80%' },
-      { name: 'Prompt Engineering', description: 'Expert. System prompts, few-shot, CoT.', level: 94, levelBar: '█████ 94%' },
+      { name: 'LangChain', description: '专家. 链式组合、工具集成、记忆。Expert.', level: 92, levelBar: '█████ 92%' },
+      { name: 'LangGraph', description: '高级. 状态机、条件路由。Advanced.', level: 90, levelBar: '█████ 90%' },
+      { name: 'LlamaIndex', description: '高级. 索引策略、查询引擎。Advanced.', level: 85, levelBar: '████░ 85%' },
+      { name: 'RAG', description: '专家. 检索增强生成流水线。Expert.', level: 93, levelBar: '█████ 93%' },
+      { name: 'GraphRAG', description: '高级. 基于图谱的RAG复杂查询。Advanced.', level: 80, levelBar: '████░ 80%' },
+      { name: 'Prompt 工程 Engineering', description: '专家. 系统提示、少样本、思维链。Expert.', level: 94, levelBar: '█████ 94%' },
     ],
   },
   {
-    title: 'KNOWLEDGE SYSTEMS',
+    title: '知识系统 KNOWLEDGE',
     level: 'LV.4/5',
     accentColor: '#FF3CAC',
     icon: Database,
     skills: [
-      { name: 'Embeddings', description: 'Advanced. Semantic embeddings, similarity search.', level: 88, levelBar: '█████ 88%' },
-      { name: 'Vector Search', description: 'Advanced. ANN, similarity metrics, indexing.', level: 87, levelBar: '█████ 87%' },
-      { name: 'PostgreSQL', description: 'Advanced. Complex queries, performance tuning.', level: 85, levelBar: '████░ 85%' },
-      { name: 'pgvector', description: 'Advanced. Vector extension, indexing strategies.', level: 82, levelBar: '████░ 82%' },
-      { name: 'Neo4j', description: 'Proficient. Graph modeling, Cypher queries.', level: 75, levelBar: '███░░ 75%' },
-      { name: 'Multi-KB Isolation', description: 'Advanced. Tenant isolation, access control.', level: 80, levelBar: '████░ 80%' },
+      { name: '嵌入 Embeddings', description: '高级. 语义嵌入、相似度搜索。Advanced.', level: 88, levelBar: '█████ 88%' },
+      { name: '向量检索 Vector Search', description: '高级. 近似最近邻、相似度度量、索引。Advanced.', level: 87, levelBar: '█████ 87%' },
+      { name: 'PostgreSQL', description: '高级. 复杂查询、性能调优。Advanced.', level: 85, levelBar: '████░ 85%' },
+      { name: 'pgvector', description: '高级. 向量扩展、索引策略。Advanced.', level: 82, levelBar: '████░ 82%' },
+      { name: 'Neo4j', description: '熟练. 图谱建模、Cypher查询。Proficient.', level: 75, levelBar: '███░░ 75%' },
+      { name: '多知识库隔离 Multi-KB Isolation', description: '高级. 租户隔离、访问控制。Advanced.', level: 80, levelBar: '████░ 80%' },
     ],
   },
   {
-    title: 'DEEP LEARNING',
+    title: '深度学习 DEEP LEARNING',
     level: 'LV.4/5',
     accentColor: '#FFD700',
     icon: Cpu,
     skills: [
-      { name: 'PyTorch', description: 'Advanced. Custom models, training loops, deployment.', level: 88, levelBar: '█████ 88%' },
-      { name: 'CNN/ResNet', description: 'Advanced. Image classification architectures.', level: 85, levelBar: '█████ 85%' },
-      { name: 'YOLOv8', description: 'Proficient. Real-time object detection, fine-tuning.', level: 78, levelBar: '████░ 78%' },
-      { name: 'LoRA/SFT', description: 'Proficient. Parameter-efficient fine-tuning.', level: 72, levelBar: '███░░ 72%' },
-      { name: 'Ollama/vLLM', description: 'Advanced. Local inference, model serving.', level: 80, levelBar: '████░ 80%' },
-      { name: 'HuggingFace', description: 'Advanced. Transformers, pipelines, model hub.', level: 85, levelBar: '█████ 85%' },
+      { name: 'PyTorch', description: '高级. 自定义模型、训练循环、部署。Advanced.', level: 88, levelBar: '█████ 88%' },
+      { name: 'CNN/ResNet', description: '高级. 图像分类架构。Advanced.', level: 85, levelBar: '█████ 85%' },
+      { name: 'YOLOv8', description: '熟练. 实时目标检测、微调。Proficient.', level: 78, levelBar: '████░ 78%' },
+      { name: 'LoRA/SFT微调 LoRA/SFT', description: '熟练. 参数高效微调。Proficient.', level: 72, levelBar: '███░░ 72%' },
+      { name: 'Ollama/vLLM', description: '高级. 本地推理、模型服务。Advanced.', level: 80, levelBar: '████░ 80%' },
+      { name: 'HuggingFace', description: '高级. Transformers、流水线、模型中心。Advanced.', level: 85, levelBar: '█████ 85%' },
     ],
   },
 ]
@@ -96,7 +96,7 @@ export default function SkillTree() {
               color: '#E8ECF1',
             }}
           >
-            SKILL TREE
+            技能树 SKILL TREE
           </h2>
           <p
             className="font-body mb-4"
@@ -107,7 +107,7 @@ export default function SkillTree() {
               color: '#8B95A5',
             }}
           >
-            Interactive skill classification system. Click nodes to inspect.
+            交互式技能分类系统，点击节点查看详情。Click nodes to inspect.
           </p>
           <div className="gradient-rainbow mx-auto" style={{ width: '60px', height: '1px' }} />
         </div>

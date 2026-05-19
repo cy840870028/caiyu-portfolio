@@ -9,7 +9,7 @@ const courses = [
   { name: '操作系统', en: 'OPERATING SYSTEMS', code: 'CS-202', color: '#7B61FF' },
   { name: '计算机网络', en: 'COMPUTER NETWORKS', code: 'CS-203', color: '#FF3CAC' },
   { name: '机器学习', en: 'MACHINE LEARNING', code: 'AI-301', color: '#FFD700' },
-  { name: '深度学习', en: 'DEEP LEARNING', code: 'AI-302', color: '#00D4FF' },
+  { name: '深度学习', en: '深度学习 DEEP LEARNING', code: 'AI-302', color: '#00D4FF' },
 ]
 
 export default function KnowledgeBase() {
@@ -93,7 +93,7 @@ export default function KnowledgeBase() {
               color: '#E8ECF1',
             }}
           >
-            KNOWLEDGE BASE
+            知识库 KNOWLEDGE BASE
           </h2>
           <p
             className="font-body mb-4"
@@ -217,7 +217,7 @@ export default function KnowledgeBase() {
           </div>
         </div>
 
-        {/* Core Curriculum Grid */}
+        {/* 核心课程 Core Curriculum Grid */}
         <div>
           <h4
             className="font-body font-semibold mb-6"
@@ -228,7 +228,7 @@ export default function KnowledgeBase() {
               color: '#E8ECF1',
             }}
           >
-            Core Curriculum
+            核心课程 Core Curriculum
           </h4>
 
           <div

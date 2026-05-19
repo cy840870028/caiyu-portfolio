@@ -10,40 +10,40 @@ import {
 const skillCategories = [
   {
     icon: Code2,
-    title: 'ENGINEERING CORE',
-    description: 'Foundational software engineering and system development capabilities',
-    skills: ['Python', 'FastAPI', 'RESTful API', 'Git', 'Docker', 'pytest', 'Frontend Dev'],
+    title: '工程核心 ENGINEERING',
+    description: '基础软件工程能力 Foundational engineering capabilities',
+    skills: ['Python', 'FastAPI', 'RESTful API', 'Git', 'Docker', 'pytest', '前端开发 Frontend'],
     accentColor: '#00D4FF',
   },
   {
     icon: Brain,
-    title: 'LLM APPLICATION',
-    description: 'Large Language Model integration, orchestration, and prompt engineering',
-    skills: ['LangChain', 'LangGraph', 'LlamaIndex', 'RAG', 'GraphRAG', 'Prompt Engineering', 'Multi-Agent'],
+    title: 'LLM 应用',
+    description: '大语言模型集成、编排与提示工程 LLM integration & prompt engineering',
+    skills: ['LangChain', 'LangGraph', 'LlamaIndex', 'RAG', 'GraphRAG', 'Prompt 工程 Engineering', '多Agent编排 Multi-Agent'],
     accentColor: '#7B61FF',
   },
   {
     icon: Database,
-    title: 'KNOWLEDGE SYSTEMS',
-    description: 'Vector databases, embeddings, and graph-based knowledge retrieval',
-    skills: ['Embeddings', 'Vector Search', 'PostgreSQL', 'pgvector', 'Neo4j', 'Text Chunking', 'Multi-KB Isolation'],
+    title: '知识系统 KNOWLEDGE',
+    description: '向量数据库、嵌入与图谱检索 Vector DBs, embeddings & graph retrieval',
+    skills: ['嵌入 Embeddings', '向量检索 Vector Search', 'PostgreSQL', 'pgvector', 'Neo4j', '文本分块 Text Chunking', '多知识库隔离 Multi-KB Isolation'],
     accentColor: '#FF3CAC',
   },
   {
     icon: Cpu,
-    title: 'DEEP LEARNING',
-    description: 'Neural network architectures, training pipelines, and model deployment',
-    skills: ['PyTorch', 'CNN', 'ResNet', 'YOLOv8', 'Image Classification', 'Object Detection', 'LoRA/SFT'],
+    title: '深度学习 DEEP LEARNING',
+    description: '神经网络架构、训练流水线与模型部署 Neural nets, training & deployment',
+    skills: ['PyTorch', 'CNN', 'ResNet', 'YOLOv8', '图像分类 Image Classification', '目标检测 Object Detection', 'LoRA/SFT微调 LoRA/SFT'],
     accentColor: '#FFD700',
   },
 ]
 
 const proficiencyData = [
-  { label: 'Engineering', value: 85 },
-  { label: 'LLM Apps', value: 90 },
-  { label: 'Knowledge Systems', value: 88 },
-  { label: 'Deep Learning', value: 82 },
-  { label: 'Model Ecosystem', value: 80 },
+  { label: '工程 Engineering', value: 85 },
+  { label: 'LLM应用 LLM Apps', value: 90 },
+  { label: '知识系统 Knowledge Systems', value: 88 },
+  { label: '深度学习 Deep Learning', value: 82 },
+  { label: '模型生态 模型生态 Model Ecosystem', value: 80 },
 ]
 
 function SkillCard({
@@ -238,7 +238,7 @@ export default function Skills() {
                 lineHeight: 1.15,
               }}
             >
-              CAPABILITY MATRIX
+              技能矩阵 CAPABILITY MATRIX
             </h2>
             <div className="w-20 h-[1px] gradient-rainbow mb-10" />
           </div>
@@ -263,9 +263,9 @@ export default function Skills() {
             ))}
           </div>
 
-          {/* Model Ecosystem Note */}
+          {/* 模型生态 模型生态 Model Ecosystem Note */}
           <p className="text-center font-mono text-xs tracking-[0.08em] text-[#4A5568]">
-            <span className="text-[#00D4FF]">[</span> Model Ecosystem: OpenAI API | HuggingFace Transformers | Ollama | vLLM | LoRA/SFT <span className="text-[#00D4FF]">]</span>
+            <span className="text-[#00D4FF]">[</span> 模型生态 模型生态 Model Ecosystem: OpenAI API | HuggingFace Transformers | Ollama | vLLM | LoRA/SFT微调 LoRA/SFT <span className="text-[#00D4FF]">]</span>
           </p>
         </div>
       </section>

@@ -102,7 +102,7 @@ export default function TerminalBoot({ onBootComplete, onCommand }: TerminalBoot
             className="mt-6 font-mono text-xs tracking-[0.08em]"
             style={{ color: '#4A5568', lineHeight: 1.8 }}
           >
-            <div>Available commands:</div>
+            <div>可用命令:</div>
             <div className="ml-4">
               <span className="text-[#00D4FF]">help</span>
               <span className="ml-4">{'\u2014'} Show all available commands</span>

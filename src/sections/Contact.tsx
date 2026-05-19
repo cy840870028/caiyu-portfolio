@@ -129,7 +129,7 @@ function CopyableLine({
         className="font-mono text-xs tracking-[0.08em] text-[#00D4FF] hover:underline cursor-pointer"
         style={{ background: 'none', border: 'none', fontSize: '0.7rem' }}
       >
-        {copied ? '[COPIED ✓]' : '[COPY]'}
+        {copied ? '[已复制 COPIED ✓]' : '[复制 COPY]'}
       </button>
     </div>
   )
@@ -167,13 +167,13 @@ export default function Contact() {
     return () => { clearTimeout(t); clearTimeout(t2) }
   }, [typingStarted])
 
-  const contactText = `> Establishing secure connection...
-> Protocol: CONTACT_CHANNEL v2.1
-> Encryption: AES-256 ✓
+  const contactText = `> 正在建立安全连接 Establishing secure connection...
+> 协议 Protocol: CONTACT_CHANNEL v2.1
+> 加密 Encryption: AES-256 ✓
 
 ========================================
-OPERATIVE: Cai Yu
-STATUS:   Available for opportunities
+操作员 OPERATIVE: 蔡宇 Cai Yu
+状态 STATUS: 开放机会 Available
 ========================================`
 
   const handleCopyEmail = useCallback(() => {
@@ -216,12 +216,12 @@ STATUS:   Available for opportunities
               lineHeight: 1.15,
             }}
           >
-            COMMUNICATION CHANNEL
+            通讯频道 COMMUNICATION CHANNEL
           </h2>
           <div className="w-20 h-[1px] gradient-rainbow" />
         </div>
 
-        {/* Contact Terminal */}
+        {/* 联系 Contact Terminal */}
         <TerminalWindow
           title="contact_protocol.exe"
           onVisible={() => setTimeout(() => setTypingStarted(true), 300)}
@@ -236,21 +236,21 @@ STATUS:   Available for opportunities
               <div className="whitespace-pre-line">
                 <br />
               </div>
-              <div className="text-[#4A5568]">{'[DIRECT LINE]'}</div>
-              <CopyableLine label="Tel:" value="15821415582" />
+              <div className="text-[#4A5568]">{'[直接线路 DIRECT LINE]'}</div>
+              <CopyableLine label="电话 Tel:" value="15821415582" />
 
-              <div className="mt-3 text-[#4A5568]">{'[SECURE MAIL]'}</div>
-              <CopyableLine label="Mail:" value="840870028@qq.com" />
+              <div className="mt-3 text-[#4A5568]">{'[安全邮箱 SECURE MAIL]'}</div>
+              <CopyableLine label="邮箱 Mail:" value="840870028@qq.com" />
 
-              <div className="mt-3 text-[#4A5568]">{'[ACADEMIC NODE]'}</div>
-              <div><span className="text-[#4A5568]">Inst: </span><span className="text-[#8B95A5]">上海第二工业大学</span></div>
-              <div><span className="text-[#4A5568]">Dept: </span><span className="text-[#8B95A5]">智能科学与技术</span></div>
+              <div className="mt-3 text-[#4A5568]">{'[学术节点 ACADEMIC NODE]'}</div>
+              <div><span className="text-[#4A5568]">院校 Inst: </span><span className="text-[#8B95A5]">上海第二工业大学</span></div>
+              <div><span className="text-[#4A5568]">院系 Dept: </span><span className="text-[#8B95A5]">智能科学与技术</span></div>
 
               <div className="mt-6 whitespace-pre-line">
                 <br />
-                {'> Connection established.'}
+                {'> 连接已建立 Connection established.'}
                 <br />
-                {'> Awaiting transmission...'}
+                {'> 等待传输 Awaiting transmission...'}
               </div>
             </div>
           )}
@@ -283,7 +283,7 @@ STATUS:   Available for opportunities
               e.currentTarget.style.boxShadow = 'none'
             }}
           >
-            Copy Email
+            复制邮箱 Copy Email
           </button>
           <button
             onClick={handleCopyPhone}
@@ -303,7 +303,7 @@ STATUS:   Available for opportunities
               e.currentTarget.style.boxShadow = 'none'
             }}
           >
-            Copy Phone
+            复制电话 Copy Phone
           </button>
         </div>
 
@@ -316,7 +316,7 @@ STATUS:   Available for opportunities
           }}
         >
           <span className="font-mono text-xs tracking-[0.08em] text-[#4A5568] mb-4">
-            // END OF TRANSMISSION //
+            // 传输结束 END OF TRANSMISSION //
           </span>
           <div className="w-[200px] h-[1px] gradient-rainbow" />
         </div>

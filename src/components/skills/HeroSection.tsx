@@ -95,7 +95,7 @@ export default function HeroSection() {
           className="block font-mono text-xs tracking-[0.08em] uppercase mb-6"
           style={{ color: '#4A5568', opacity: 0 }}
         >
-          MAIN TERMINAL &gt; CAPABILITY MATRIX
+          MAIN TERMINAL &gt; 技能矩阵 CAPABILITY MATRIX
         </span>
 
         {/* Title */}
@@ -109,7 +109,7 @@ export default function HeroSection() {
             animation: 'glow-pulse 3s ease-in-out infinite',
           }}
         >
-          CAPABILITY MATRIX
+          技能矩阵 CAPABILITY MATRIX
         </h1>
 
         {/* Subtitle */}

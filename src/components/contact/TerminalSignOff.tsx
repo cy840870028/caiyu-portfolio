@@ -6,7 +6,7 @@ const SIGN_OFF_LINES = [
   'Session complete.',
   'Thank you for accessing the terminal.',
   '',
-  '// END OF TRANSMISSION',
+  '// 传输结束 END OF TRANSMISSION',
 ]
 
 export default function TerminalSignOff() {

@@ -69,7 +69,7 @@ export default function SocialLinks() {
             className="mb-6"
           >
             <span className="font-mono text-xs tracking-[0.08em] text-[#00D4FF]">
-              ls -la /links/
+              ls -la /链接/
             </span>
           </motion.div>
         )}

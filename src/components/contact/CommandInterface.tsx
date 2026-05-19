@@ -19,8 +19,8 @@ const TERMINAL_CONTENT = [
   '\u2551         DIRECT CONTACT CHANNELS           \u2551',
   '\u2560\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2563',
   '\u2551                                           \u2551',
-  '\u2551  [TEL]   15821415582          [COPY] \u2706   \u2551',
-  '\u2551  [MAIL]  840870028@qq.com     [COPY] \u2709   \u2551',
+  '\u2551  [TEL]   15821415582          [复制 COPY] \u2706   \u2551',
+  '\u2551  [MAIL]  840870028@qq.com     [复制 COPY] \u2709   \u2551',
   '\u2551                                           \u2551',
   '\u2560\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2563',
   '\u2551         ACADEMIC AFFILIATION              \u2551',
@@ -34,7 +34,7 @@ const TERMINAL_CONTENT = [
   '\u255A\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255D',
   '',
   'Data loaded successfully.',
-  'Click [COPY] buttons to copy to clipboard.',
+  'Click [复制 COPY] buttons to copy to clipboard.',
 ]
 
 export default function CommandInterface() {
@@ -119,7 +119,7 @@ export default function CommandInterface() {
           >
             <span className="font-mono text-xs tracking-[0.08em]" style={{ color: '#4A5568' }}>
               <span className="gradient-text">// 04</span>
-              {' \u2014 COMMUNICATION CHANNEL'}
+              {' \u2014 通讯频道 COMMUNICATION CHANNEL'}
             </span>
           </motion.div>
         )}
@@ -179,9 +179,9 @@ export default function CommandInterface() {
                     <span className="text-[#00D4FF]">&gt; </span>
                     <span className="text-[#E8ECF1]">{line}</span>
                   </span>
-                ) : line.includes('[COPY]') ? (
+                ) : line.includes('[复制 COPY]') ? (
                   <span>
-                    {line.split('[COPY]')[0]}
+                    {line.split('[复制 COPY]')[0]}
                     <button
                       onClick={() => {
                         if (line.includes('[TEL]')) handleCopyPhone()
@@ -195,7 +195,7 @@ export default function CommandInterface() {
                         cursor: 'pointer',
                       }}
                     >
-                      {line.includes('[TEL]') && copiedPhone ? '[COPIED \u2713]' : line.includes('[MAIL]') && copiedEmail ? '[COPIED \u2713]' : '[COPY]'}
+                      {line.includes('[TEL]') && copiedPhone ? '[COPIED \u2713]' : line.includes('[MAIL]') && copiedEmail ? '[COPIED \u2713]' : '[复制 COPY]'}
                     </button>
                     {line.includes('[TEL]') ? (
                       <span className="ml-1">
@@ -255,8 +255,8 @@ export default function CommandInterface() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="flex flex-wrap items-center justify-center gap-4 mt-8"
           >
-            <CopyButton label="Copy Email" onClick={handleCopyEmail} copied={copiedEmail} variant="primary" />
-            <CopyButton label="Copy Phone" onClick={handleCopyPhone} copied={copiedPhone} variant="secondary" />
+            <CopyButton label="复制邮箱 Copy Email" onClick={handleCopyEmail} copied={copiedEmail} variant="primary" />
+            <CopyButton label="复制电话 Copy Phone" onClick={handleCopyPhone} copied={copiedPhone} variant="secondary" />
             <CopyAllButton />
           </motion.div>
         )}
@@ -309,8 +309,8 @@ function CopyAllButton() {
   const [copied, setCopied] = useState(false)
 
   const handleCopyAll = useCallback(async () => {
-    const text = `Name: Cai Yu (\u8521\u5B87)
-Role: AI Application Engineer
+    const text = `姓名 Name: 蔡宇 Cai Yu (\u8521\u5B87)
+角色 Role: AI应用开发工程师
 Phone: 15821415582
 Email: 840870028@qq.com
 Location: Shanghai, China`

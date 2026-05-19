@@ -182,7 +182,7 @@ export default function Hero() {
   const [showBadges, setShowBadges] = useState(false)
   const [scrolled, setScrolled] = useState(false)
   const sectionRef = useRef<HTMLElement>(null)
-  const fullStatus = '[ SYSTEM ONLINE ]'
+  const fullStatus = '[ 系统在线 SYSTEM ONLINE ]'
 
   /* typing effect */
   useEffect(() => {
@@ -312,7 +312,7 @@ export default function Hero() {
             transition: 'all 0.5s cubic-bezier(0.16, 1, 0.3, 1)',
           }}
         >
-          AI Application Engineer // Student // Smart Intelligence
+          AI应用开发工程师 // 在校生 // 智能科学与技术
         </p>
 
         {/* Status Indicators */}
@@ -325,9 +325,9 @@ export default function Hero() {
           }}
         >
           {[
-            { dot: '#27CA40', text: 'STATUS: ONLINE' },
-            { dot: '#00D4FF', text: 'CLEARANCE: L3' },
-            { dot: '#7B61FF', text: 'LOCATION: SHANGHAI' },
+            { dot: '#27CA40', text: '状态: 在线 ONLINE' },
+            { dot: '#00D4FF', text: '权限: L3' },
+            { dot: '#7B61FF', text: '坐标: 上海 SHANGHAI' },
           ].map((badge, i) => (
             <span
               key={i}
@@ -356,7 +356,7 @@ export default function Hero() {
       >
         <ChevronDown className="w-5 h-5 text-[#4A5568] animate-float-slow" />
         <span className="font-mono text-[0.75rem] tracking-[0.08em] text-[#4A5568]">
-          SCROLL TO ACCESS
+          向下滚动 SCROLL
         </span>
       </button>
     </section>

@@ -163,36 +163,36 @@ const vtuberArch = `┌───────────────────
 /* ─────────────────────── Tech Stack Data ─────────────────────── */
 
 const auditTech = [
-  { name: 'LangGraph', description: 'Multi-node audit workflow orchestration', role: 'CORE' },
-  { name: 'RAG Pipeline', description: 'Retrieval-augmented generation for context', role: 'AI' },
-  { name: 'FastAPI', description: 'High-performance async API gateway', role: 'BACKEND' },
-  { name: 'PostgreSQL', description: 'Document and audit record persistence', role: 'STORAGE' },
-  { name: 'pgvector', description: 'Vector embedding storage and similarity search', role: 'STORAGE' },
-  { name: 'Neo4j', description: 'Graph-based knowledge relationship mapping', role: 'STORAGE' },
-  { name: 'OpenAI API', description: 'LLM for consistency analysis and generation', role: 'AI' },
-  { name: 'Markdown Export', description: 'Structured report generation', role: 'OUTPUT' },
-  { name: 'Source Tracking', description: 'Evidence chain for all audit decisions', role: 'FEATURE' },
+  { name: 'LangGraph', description: '多节点审核工作流编排 Multi-node audit workflow', role: 'CORE' },
+  { name: 'RAG Pipeline', description: '检索增强生成用于上下文 RAG for context', role: 'AI' },
+  { name: 'FastAPI', description: '高性能异步API网关 High-performance async API', role: 'BACKEND' },
+  { name: 'PostgreSQL', description: '文档与审核记录持久化 Document persistence', role: 'STORAGE' },
+  { name: 'pgvector', description: '向量嵌入存储与相似度搜索 Vector embedding storage', role: 'STORAGE' },
+  { name: 'Neo4j', description: '图谱知识关系映射 Graph knowledge mapping', role: 'STORAGE' },
+  { name: 'OpenAI API', description: 'LLM一致性分析与生成 LLM consistency analysis', role: 'AI' },
+  { name: 'Markdown Export', description: '结构化报告生成 Structured report', role: 'OUTPUT' },
+  { name: 'Source Tracking', description: '所有审核决策的证据链 Evidence chain', role: 'FEATURE' },
 ];
 
 const vtuberTech = [
-  { name: 'LangGraph', description: 'Agent workflow state machine', role: 'CORE' },
-  { name: 'FastAPI', description: 'Async API gateway + WebSocket', role: 'BACKEND' },
-  { name: 'SQLite', description: 'Chat history and queue persistence', role: 'STORAGE' },
-  { name: 'Danmaku SDK', description: 'Bilibili live stream integration', role: 'INPUT' },
-  { name: 'OBS Mock', description: 'Scene control integration', role: 'OUTPUT' },
-  { name: 'TTS Mock', description: 'Text-to-speech output', role: 'OUTPUT' },
-  { name: 'Song Queue', description: 'Music request management', role: 'FEATURE' },
-  { name: 'Risk Filter', description: 'Prompt injection detection', role: 'SECURITY' },
-  { name: 'Web Dashboard', description: 'Real-time monitoring interface', role: 'UI' },
+  { name: 'LangGraph', description: 'Agent工作流状态机 Agent workflow state machine', role: 'CORE' },
+  { name: 'FastAPI', description: '异步API网关 + WebSocket Async API gateway', role: 'BACKEND' },
+  { name: 'SQLite', description: '聊天记录与队列持久化 Chat persistence', role: 'STORAGE' },
+  { name: 'Danmaku SDK', description: 'Bilibili直播流集成 Bilibili live integration', role: 'INPUT' },
+  { name: 'OBS Mock', description: '场景控制集成 Scene control', role: 'OUTPUT' },
+  { name: 'TTS Mock', description: '文本转语音输出 TTS output', role: 'OUTPUT' },
+  { name: 'Song Queue', description: '点歌请求管理 Music request management', role: 'FEATURE' },
+  { name: 'Risk Filter', description: 'Prompt注入检测 Prompt injection detection', role: 'SECURITY' },
+  { name: 'Web Dashboard', description: '实时监控界面 Real-time monitoring', role: 'UI' },
 ];
 
 const ecommerceTech = [
-  { name: 'PyTorch', description: 'Deep learning framework', role: 'CORE' },
-  { name: 'ResNet18', description: 'CNN architecture for classification', role: 'MODEL' },
-  { name: 'FastAPI', description: 'Async inference API server', role: 'BACKEND' },
-  { name: 'Docker', description: 'Containerized deployment', role: 'DEVOPS' },
-  { name: 'Image Preprocess', description: 'RGBA removal, aspect resize', role: 'PIPELINE' },
-  { name: 'Native Frontend', description: 'Upload, display, auto-fill', role: 'UI' },
+  { name: 'PyTorch', description: '深度学习框架 Deep learning framework', role: 'CORE' },
+  { name: 'ResNet18', description: '图像分类CNN架构 CNN architecture', role: 'MODEL' },
+  { name: 'FastAPI', description: '异步推理API服务 Async inference API', role: 'BACKEND' },
+  { name: 'Docker', description: '容器化部署 Containerized deployment', role: 'DEVOPS' },
+  { name: 'Image Preprocess', description: 'RGBA去除、等比缩放 RGBA removal', role: 'PIPELINE' },
+  { name: 'Native Frontend', description: '上传、展示、自动填充 Upload & auto-fill', role: 'UI' },
 ];
 
 /* ─────────────────────── Status Badge ─────────────────────── */
@@ -306,7 +306,7 @@ function LayerBlock({
   );
 }
 
-/* ─────────────────────── Main Projects Page ─────────────────────── */
+/* ─────────────────────── Main 项目 Projects Page ─────────────────────── */
 export default function Projects() {
   const heroRef = useRef<HTMLDivElement>(null);
   const heroTitleRef = useRef<HTMLHeadingElement>(null);
@@ -575,7 +575,7 @@ export default function Projects() {
               MAIN TERMINAL
             </Link>
             <span className="mx-2">&gt;</span>
-            <span style={{ color: '#00D4FF' }}>MISSION ARCHIVE</span>
+            <span style={{ color: '#00D4FF' }}>项目档案 MISSION ARCHIVE</span>
           </div>
 
           {/* Page Title */}
@@ -588,7 +588,7 @@ export default function Projects() {
               color: '#E8ECF1',
             }}
           >
-            MISSION ARCHIVE
+            项目档案 MISSION ARCHIVE
           </h1>
 
           {/* Subtitle */}
@@ -643,7 +643,7 @@ export default function Projects() {
                 className="font-mono text-xs tracking-[0.08em] block mb-2"
                 style={{ color: '#00D4FF' }}
               >
-                MISSION-01
+                任务-01 MISSION-01
               </span>
               <h2
                 className="font-display text-2xl md:text-3xl font-normal tracking-[0.04em]"
@@ -667,7 +667,7 @@ export default function Projects() {
                 className="font-mono text-xs tracking-[0.08em]"
                 style={{ color: '#00D4FF' }}
               >
-                INDEPENDENT DEVELOPMENT
+                独立开发 INDEPENDENT
               </span>
             </div>
           </div>
@@ -699,7 +699,7 @@ export default function Projects() {
                 className="font-mono text-xs tracking-[0.08em]"
                 style={{ color: '#00D4FF' }}
               >
-                MISSION OBJECTIVE
+                任务目标 MISSION OBJECTIVE
               </span>
             </div>
             <p
@@ -714,7 +714,7 @@ export default function Projects() {
           <div className="p1-arch-trigger">
             <div className="pl-4 py-1 mb-4" style={{ borderLeft: '2px solid #00D4FF' }}>
               <span className="font-mono text-xs tracking-[0.08em]" style={{ color: '#00D4FF' }}>
-                SYSTEM ARCHITECTURE
+                系统架构 SYSTEM ARCHITECTURE
               </span>
             </div>
             <TerminalWindow title="architecture_diagram_v1.sys">
@@ -732,7 +732,7 @@ export default function Projects() {
           <div>
             <div className="pl-4 py-1 mb-4" style={{ borderLeft: '2px solid #00D4FF' }}>
               <span className="font-mono text-xs tracking-[0.08em]" style={{ color: '#00D4FF' }}>
-                TECHNICAL COMPONENTS
+                技术 技术组件 TECHNICAL COMPONENTS
               </span>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
@@ -746,13 +746,13 @@ export default function Projects() {
           <div className="p1-results-trigger">
             <div className="pl-4 py-1 mb-4" style={{ borderLeft: '2px solid #00D4FF' }}>
               <span className="font-mono text-xs tracking-[0.08em]" style={{ color: '#00D4FF' }}>
-                MISSION RESULTS
+                任务成果 MISSION RESULTS
               </span>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-              <ResultCard metric="100%" label="Structured Audit Coverage" index={0} triggered={p1ResultsTriggered} />
-              <ResultCard metric="3x" label="Efficiency vs Manual Review" index={1} triggered={p1ResultsTriggered} />
-              <ResultCard metric="∞" label="Scalable to Multiple IPs" index={2} triggered={p1ResultsTriggered} />
+              <ResultCard metric="100%" label="结构化审核覆盖 Structured Audit Coverage" index={0} triggered={p1ResultsTriggered} />
+              <ResultCard metric="3x" label="较人工审核效率 Efficiency vs Manual" index={1} triggered={p1ResultsTriggered} />
+              <ResultCard metric="∞" label="可扩展至多IP Scalable to Multiple IPs" index={2} triggered={p1ResultsTriggered} />
               <ResultCard metric="24/7" label="Automated Q&amp;A Available" index={3} triggered={p1ResultsTriggered} />
             </div>
           </div>
@@ -776,7 +776,7 @@ export default function Projects() {
           <div className="space-y-4">
             <div className="p2-header-animate">
               <span className="font-mono text-xs tracking-[0.08em] block mb-2" style={{ color: '#00D4FF' }}>
-                MISSION-02
+                任务-02 MISSION-02
               </span>
               <h2
                 className="font-display text-2xl md:text-3xl font-normal tracking-[0.04em]"
@@ -794,7 +794,7 @@ export default function Projects() {
                 2026.04 — 2026.05
               </span>
               <span className="font-mono text-xs tracking-[0.08em]" style={{ color: '#00D4FF' }}>
-                INDEPENDENT DEVELOPMENT
+                独立开发 INDEPENDENT
               </span>
             </div>
           </div>
@@ -820,7 +820,7 @@ export default function Projects() {
           <div className="p2-objective opacity-0">
             <div className="pl-4 py-1 mb-3" style={{ borderLeft: '2px solid #00D4FF' }}>
               <span className="font-mono text-xs tracking-[0.08em]" style={{ color: '#00D4FF' }}>
-                MISSION OBJECTIVE
+                任务目标 MISSION OBJECTIVE
               </span>
             </div>
             <p className="font-body text-base leading-relaxed" style={{ color: '#8B95A5', lineHeight: 1.8 }}>
@@ -832,7 +832,7 @@ export default function Projects() {
           <div className="p2-arch-trigger">
             <div className="pl-4 py-1 mb-4" style={{ borderLeft: '2px solid #00D4FF' }}>
               <span className="font-mono text-xs tracking-[0.08em]" style={{ color: '#00D4FF' }}>
-                SYSTEM ARCHITECTURE
+                系统架构 SYSTEM ARCHITECTURE
               </span>
             </div>
             <TerminalWindow title="architecture_diagram_v2.sys">
@@ -846,7 +846,7 @@ export default function Projects() {
           <div>
             <div className="pl-4 py-1 mb-4" style={{ borderLeft: '2px solid #00D4FF' }}>
               <span className="font-mono text-xs tracking-[0.08em]" style={{ color: '#00D4FF' }}>
-                TECHNICAL COMPONENTS
+                技术 技术组件 TECHNICAL COMPONENTS
               </span>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
@@ -860,14 +860,14 @@ export default function Projects() {
           <div className="p2-results-trigger">
             <div className="pl-4 py-1 mb-4" style={{ borderLeft: '2px solid #00D4FF' }}>
               <span className="font-mono text-xs tracking-[0.08em]" style={{ color: '#00D4FF' }}>
-                MISSION RESULTS
+                任务成果 MISSION RESULTS
               </span>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-              <ResultCard metric="5+" label="Integrated Services" index={0} triggered={p2ResultsTriggered} />
-              <ResultCard metric="&lt;100ms" label="Average Response Time" index={1} triggered={p2ResultsTriggered} />
-              <ResultCard metric="100%" label="Prompt Injection Blocked" index={2} triggered={p2ResultsTriggered} />
-              <ResultCard metric="24/7" label="Continuous Operation" index={3} triggered={p2ResultsTriggered} />
+              <ResultCard metric="5+" label="集成的服务 Integrated Services" index={0} triggered={p2ResultsTriggered} />
+              <ResultCard metric="&lt;100ms" label="平均响应时间 Average Response Time" index={1} triggered={p2ResultsTriggered} />
+              <ResultCard metric="100%" label="Prompt注入拦截 Prompt Injection Blocked" index={2} triggered={p2ResultsTriggered} />
+              <ResultCard metric="24/7" label="持续运行 Continuous Operation" index={3} triggered={p2ResultsTriggered} />
             </div>
           </div>
         </div>
@@ -889,7 +889,7 @@ export default function Projects() {
           <div className="space-y-4">
             <div className="p3-header-animate">
               <span className="font-mono text-xs tracking-[0.08em] block mb-2" style={{ color: '#00D4FF' }}>
-                MISSION-03
+                任务-03 MISSION-03
               </span>
               <h2
                 className="font-display text-2xl md:text-3xl font-normal tracking-[0.04em]"
@@ -907,7 +907,7 @@ export default function Projects() {
                 2026.03 — 2026.04
               </span>
               <span className="font-mono text-xs tracking-[0.08em]" style={{ color: '#00D4FF' }}>
-                INDEPENDENT DEVELOPMENT
+                独立开发 INDEPENDENT
               </span>
             </div>
           </div>
@@ -933,7 +933,7 @@ export default function Projects() {
           <div className="p3-objective opacity-0">
             <div className="pl-4 py-1 mb-3" style={{ borderLeft: '2px solid #00D4FF' }}>
               <span className="font-mono text-xs tracking-[0.08em]" style={{ color: '#00D4FF' }}>
-                MISSION OBJECTIVE
+                任务目标 MISSION OBJECTIVE
               </span>
             </div>
             <p className="font-body text-base leading-relaxed" style={{ color: '#8B95A5', lineHeight: 1.8 }}>
@@ -945,19 +945,19 @@ export default function Projects() {
           <div>
             <div className="pl-4 py-1 mb-4" style={{ borderLeft: '2px solid #00D4FF' }}>
               <span className="font-mono text-xs tracking-[0.08em]" style={{ color: '#00D4FF' }}>
-                THREE-LAYER ARCHITECTURE
+                三层架构 THREE-LAYER ARCHITECTURE
               </span>
             </div>
             <div className="space-y-4 relative">
               {/* Model Layer */}
               <LayerBlock
-                label="MODEL LAYER"
+                label="模型层 MODEL LAYER"
                 labelColor="#FFD700"
                 items={[
-                  'Architecture: ResNet18 (PyTorch)',
-                  'Classes: 45 product categories',
-                  'Augmentation: Color jitter, random crop, horizontal flip',
-                  'Test Accuracy: 85%+',
+                  '架构: ResNet18 (PyTorch)',
+                  '类别: 45种商品类别',
+                  '增强: 色彩抖动、随机裁剪、水平翻转',
+                  '测试准确率: 85%+',
                 ]}
                 slideDirection="left"
                 delay={0}
@@ -969,15 +969,15 @@ export default function Projects() {
                   <path d="M10 0L10 20M10 20L4 14M10 20L16 14" stroke="#4A5568" strokeWidth="1.5" />
                 </svg>
               </div>
-              {/* Engineering Layer */}
+              {/* 工程 Engineering Layer */}
               <LayerBlock
-                label="ENGINEERING LAYER"
+                label="工程层 ENGINEERING LAYER"
                 labelColor="#00D4FF"
                 items={[
-                  'Framework: FastAPI (async)',
-                  'Preprocessing: RGBA channel removal, aspect-ratio-preserving resize',
+                  '框架: FastAPI (异步)',
+                  '预处理: RGBA通道剔除、保比例缩放',
                   'Latency: End-to-end &lt; 1 second',
-                  'Deployment: Docker containerized',
+                  '部署: Docker容器化',
                 ]}
                 slideDirection="right"
                 delay={0.1}
@@ -991,13 +991,13 @@ export default function Projects() {
               </div>
               {/* Frontend Layer */}
               <LayerBlock
-                label="FRONTEND LAYER"
+                label="前端层 FRONTEND LAYER"
                 labelColor="#7B61FF"
                 items={[
-                  'Native frontend stack (HTML/CSS/JS)',
-                  'Drag-and-drop image upload',
-                  'Real-time confidence visualization',
-                  'Auto-fill classification form fields',
+                  '原生前端技术栈 (HTML/CSS/JS)',
+                  '拖拽上传图片',
+                  '实时置信度可视化',
+                  '自动填充分类表单字段',
                 ]}
                 slideDirection="left"
                 delay={0.2}
@@ -1010,7 +1010,7 @@ export default function Projects() {
           <div>
             <div className="pl-4 py-1 mb-4" style={{ borderLeft: '2px solid #00D4FF' }}>
               <span className="font-mono text-xs tracking-[0.08em]" style={{ color: '#00D4FF' }}>
-                TECHNICAL COMPONENTS
+                技术 技术组件 TECHNICAL COMPONENTS
               </span>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
@@ -1024,7 +1024,7 @@ export default function Projects() {
           <div className="p3-results-trigger">
             <div className="pl-4 py-1 mb-4" style={{ borderLeft: '2px solid #00D4FF' }}>
               <span className="font-mono text-xs tracking-[0.08em]" style={{ color: '#00D4FF' }}>
-                MISSION RESULTS
+                任务成果 MISSION RESULTS
               </span>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
@@ -1087,7 +1087,7 @@ export default function Projects() {
                 e.currentTarget.style.boxShadow = 'none';
               }}
             >
-              Return to Terminal
+              返回终端
             </Link>
             <Link
               to="/contact"
@@ -1106,7 +1106,7 @@ export default function Projects() {
                 e.currentTarget.style.boxShadow = 'none';
               }}
             >
-              Contact Operative
+              联系 联系操作员
             </Link>
           </div>
 
